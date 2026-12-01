@@ -44,7 +44,7 @@
         <PackageReference Include="Soenneker.Utils.Delay" Version="11.0.114" />
         <PackageReference Include="Soenneker.Utils.File.Download" Version="11.0.1878" />
         <PackageReference Include="Microsoft.Extensions.Hosting" Version="11.0.0" />
-        <PackageReference Include="Soenneker.Managers.Runners" Version="11.0.2769" />
+        <PackageReference Include="Soenneker.Managers.Runners" Version="11.0.2770" />
     </ItemGroup>
     <ItemGroup>
     </ItemGroup>
