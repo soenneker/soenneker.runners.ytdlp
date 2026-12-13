@@ -41,8 +41,8 @@
 
     <ItemGroup>
         <PackageReference Include="Soenneker.Extensions.LoggerConfiguration" Version="11.0.1514" />
-        <PackageReference Include="Soenneker.Utils.Delay" Version="11.0.120" />
-        <PackageReference Include="Soenneker.Utils.File.Download" Version="11.0.1928" />
+        <PackageReference Include="Soenneker.Utils.Delay" Version="11.0.121" />
+        <PackageReference Include="Soenneker.Utils.File.Download" Version="11.0.1931" />
         <PackageReference Include="Microsoft.Extensions.Hosting" Version="11.0.1" />
         <PackageReference Include="Soenneker.Managers.Runners" Version="11.0.2850" />
     </ItemGroup>
