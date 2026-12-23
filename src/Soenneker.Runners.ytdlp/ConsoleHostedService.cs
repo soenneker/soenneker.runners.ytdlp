@@ -7,6 +7,7 @@ using Microsoft.Extensions.Logging;
 using Soenneker.Managers.Runners.Abstract;
 using Soenneker.Utils.Delay;
 using Soenneker.Utils.File.Download.Abstract;
+using Soenneker.Runners.Hosting;
 
 namespace Soenneker.Runners.ytdlp;
 
@@ -86,13 +87,5 @@ public class ConsoleHostedService : IHostedService
     /// </summary>
     /// <param name="cancellationToken">Token used to cancel the operation.</param>
     /// <returns>A task that completes after the Console Hosted Service has stopped.</returns>
-    public Task StopAsync(CancellationToken cancellationToken)
-    {
-        if (_logger.IsEnabled(LogLevel.Debug))
-            _logger.LogDebug("Exiting with return code: {exitCode}", _exitCode);
-
-        // Exit code may be null if the user cancelled via Ctrl+C/SIGTERM
-        Environment.ExitCode = _exitCode.GetValueOrDefault(-1);
-        return Task.CompletedTask;
-    }
+    public Task StopAsync(CancellationToken cancellationToken) => RunnerHost.Stop(_exitCode, _logger);
 }
